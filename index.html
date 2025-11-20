@@ -1,0 +1,100 @@
+<!--
+Starter Kit: "My First GitHub Pages Website"
+Created for a non-coder who wants a quick, friendly way to publish a personal site on GitHub Pages.
+
+How to use this file:
+1. Click 'Open in editor' in the canvas to edit the HTML directly.
+2. Replace the placeholder text surrounded by DOUBLE BRACES, e.g. {{YOUR_NAME}}, with your content.
+3. Copy this file (index.html) into a new GitHub repository named exactly: username.github.io (replace `username` with your GitHub username), or create any repo and enable GitHub Pages from the repo settings.
+4. Use the GitHub web UI to upload index.html (no Git commands needed). Enable Pages on the repo's Settings > Pages and choose the default branch.
+
+This starter kit is based on the step-by-step friendly workflow described in your uploaded guide: see the Knowledge Base for context. fileciteturn0file0
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rajendra Khot — Gold Plus </title>
+  <meta name="description" content="Gold Plus Float Glass Pvt Ltd">
+  <style>
+    /* Minimal, friendly styling so non-coders can edit in one file */
+    :root{--maxw:900px;--accent:#2563eb}
+    body{font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; line-height:1.5; margin:0; padding:32px; display:flex; justify-content:center; background:#f7fbff}
+    .wrap{max-width:var(--maxw); width:100%; background:white; border-radius:12px; box-shadow:0 6px 30px rgba(20,20,60,0.06); padding:36px}
+    header{display:flex; align-items:center; gap:18px}
+    .avatar{width:84px; height:84px; border-radius:12px; background:linear-gradient(135deg,#e6f0ff,#fff); display:flex; align-items:center; justify-content:center; font-weight:700}
+    h1{margin:0; font-size:1.6rem}
+    p.lead{margin:8px 0 18px; color:#374151}
+    nav a{margin-right:12px; text-decoration:none; color:var(--accent)}
+    section{margin-top:28px}
+    .projects{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px}
+    .card{border:1px solid #eef2ff; padding:12px; border-radius:10px; background:#fff}
+    footer{margin-top:28px; color:#6b7280; font-size:0.9rem}
+    .btn{display:inline-block; padding:8px 12px; background:var(--accent); color:white; text-decoration:none; border-radius:8px}
+    pre{background:#0f172a; color:#e6eef8; padding:12px; border-radius:8px; overflow:auto}
+    @media(max-width:560px){body{padding:18px} .avatar{width:64px;height:64px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div style="text-align:center; margin-bottom:20px;">
+      <img src="logo.png" alt="Gold Plus Float Glass Logo" style="max-width:260px; height:auto;">
+    </div>
+    
+
+    <section id="about">
+      <h2>About</h2>
+      <p>At Gold Plus, our journey began with a simple yet powerful vision in 1985: to create and deliver high-quality glass products that serve diverse industries and enhance everyday life. What started as a local manufacturing initiative has rapidly grown into a nationally recognized brand. Today, we proudly hold 26% of India’s float glass manufacturing capacity.</p>
+      <!-- AI prompt to generate About paragraph:
+           "Write a friendly 3-sentence About Me for a personal website for someone who is a [ROLE], enjoys [HOBBIES], and wants to [GOAL]." -->
+    </section>
+
+    <section id="plant">
+      <h2>Our Manufacturing Plant</h2>
+      <p>Explore a glimpse of our state-of-the-art manufacturing facility, where world‑class float glass is produced with precision, innovation, and commitment to quality.</p>
+      <img src="Plant View PIC 2.jpg" alt="Gold Plus Manufacturing Plant" style="width:100%; border-radius:12px; margin-top:16px;">
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Clear Float Glass</h3>
+          <p>A high‑quality, versatile clear float glass used across architectural, interior, and industrial applications.</p>
+          <p><a class="btn" href="#">View</a></p>
+        </div>
+        <div class="card">
+          <h3>Optimystic Reflecta Glass</h3>
+          <p>A premium reflective glass designed for energy efficiency, aesthetics, and modern building façades.</p>
+          <p><a class="btn" href="#">View</a></p>
+        </div>
+      </div>
+      <!-- AI prompt to generate a project blurb:
+           "Write a 1-sentence project blurb describing [PROJECT_NAME], what it does, and who it's for." -->
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email me at <a href="mailto:info@goldplusgroup.com">info@goldplusgroup.com</a> or follow me on <a href="https://x.com/goldplusglass/">social</a>.</p>
+      <!-- Replace SOCIAL_LINK with your Twitter/LinkedIn/GitHub profile URL -->
+    </section>
+
+    <section id="deploy">
+      <h2>How to publish (quick, no-code)</h2>
+      <ol>
+        <li>Create a GitHub account if you don't have one: <strong>github.com</strong>.</li>
+        <li>Create a new repository named exactly <code>YOURUSERNAME.github.io</code> (replace <code>YOURUSERNAME</code>).</li>
+        <li>Open the repo, click "Add file" → "Upload files" → drag and drop this <code>index.html</code> file you edited, then commit (press "Commit changes").</li>
+        <li>Visit Settings → Pages and ensure the site is being served from the default branch (main). After a minute or two your site will be live at <code>https://YOURUSERNAME.github.io</code>.</li>
+      </ol>
+      <p>If you prefer, you can create the repo with any name and enable Pages from the repository settings — the path will then be <code>https://YOURUSERNAME.github.io/REPO_NAME/</code>.</p>
+    </section>
+
+    <footer>
+      <p>Made with ❤️ — edit this file to make the site yours. Need help customizing copy or layout? Ask me and I’ll generate content for each placeholder.</p>
+    </footer>
+  </main>
+</body>
+</html>
